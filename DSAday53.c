@@ -8,7 +8,6 @@ int check(char s[], int l, int r){
     return check(s,l+1,r-1);
 }
 int main(){
-
     char s[30];
     printf("Enter the String : ");
     scanf("%s",s);
